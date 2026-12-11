@@ -1,0 +1,259 @@
+/* ==================================================
+   DEV GAMES - TDS262N
+   Senac São Leopoldo | Tecnologia
+   Folha de estilos (CSS)
+
+   CSS (Cascading Style Sheets) | Folha de estilo em cascata
+================================================== */
+
+
+/* ==================================================
+   1. CONFIGURAÇÕES GERAIS
+================================================== */
+
+/* O seletor universal (*) aplica estilos a todos os elementos. */
+* {
+    /* Inclui o preenchimento e as bordas no tamanho do elemento. */
+    box-sizing: border-box;
+}
+
+/* Define a aparência geral da página. */
+body {
+    margin: 0;                       /* Remove a margem padrão. */
+    font-family: Arial, sans-serif;  /* Define a fonte do texto. */
+    background: #101827;             /* Cor de fundo da página. */
+    color: #f1f5ff;                  /* Cor padrão dos textos. */
+}
+
+
+/* ==================================================
+   2. CABEÇALHO (HEADER)
+================================================== */
+
+header {
+    background: #173c85;     /* Cor de fundo do cabeçalho. */
+    text-align: center;      /* Centraliza os textos. */
+    padding: 32px 16px;      /* Espaçamento interno vertical e horizontal. */
+}
+
+/* Título principal da página. */
+h1 {
+    margin: 0;               /* Remove a margem padrão do título. */
+}
+
+
+/* ==================================================
+   3. CONTEÚDO PRINCIPAL (MAIN)
+================================================== */
+
+main {
+    max-width: 1000px;       /* Define a largura máxima do conteúdo. */
+    margin: auto;            /* Centraliza o conteúdo horizontalmente. */
+    padding: 20px;           /* Adiciona espaçamento interno. */
+}
+
+
+/* ==================================================
+   4. CATÁLOGO DE JOGOS - CSS GRID
+================================================== */
+
+/*
+    O CSS Grid permite organizar elementos em linhas e colunas.
+
+    Neste projeto, os produtos serão distribuídos em três colunas
+    de tamanhos iguais.
+*/
+
+.catalogo {
+    display: grid;                          /* Ativa o CSS Grid. */
+    grid-template-columns: repeat(3, 1fr);  /* Cria três colunas iguais. */
+    gap: 16px;                              /* Espaço entre os produtos. */
+}
+
+
+/* ==================================================
+   5. CARDS DOS PRODUTOS E CARRINHO
+================================================== */
+
+/*
+    Podemos utilizar uma vírgula para aplicar as mesmas
+    propriedades CSS a diferentes seletores.
+*/
+
+.produto,
+.carrinho {
+    background: #202d43;     /* Cor de fundo dos cards. */
+    border-radius: 12px;     /* Arredonda os cantos. */
+    padding: 16px;           /* Espaçamento interno. */
+}
+
+/* Configuração das imagens dos jogos. */
+.produto img {
+    width: 100%;             /* Ocupa toda a largura disponível. */
+    max-height: 260px;       /* Limita a altura da imagem. */
+    object-fit: contain;     /* Preserva a proporção sem cortar a imagem. */
+}
+
+
+/* ==================================================
+   6. PREÇOS E VALOR TOTAL
+================================================== */
+
+.preco,
+.total {
+    color: #9ac5ff;          /* Destaca os valores em azul-claro. */
+    font-size: 1.3rem;       /* Aumenta o tamanho do texto. */
+    font-weight: bold;       /* Aplica negrito. */
+}
+
+
+/* ==================================================
+   7. CONTROLE DE QUANTIDADE - FLEXBOX
+================================================== */
+
+/*
+    O Flexbox facilita o alinhamento dos elementos.
+
+    Neste caso, organiza os botões de diminuir e aumentar
+    a quantidade de jogos.
+
+    Exemplo:
+
+        [ - ]       1       [ + ]
+*/
+
+.quantidade {
+    display: flex;                   /* Ativa o Flexbox. */
+    align-items: center;             /* Centraliza os itens verticalmente. */
+    justify-content: space-between;  /* Distribui os itens horizontalmente. */
+    gap: 12px;                       /* Define o espaço entre os elementos. */
+}
+
+
+/* ==================================================
+   8. ESTILIZAÇÃO DOS BOTÕES
+================================================== */
+
+button {
+    background: #2864c7;     /* Cor de fundo. */
+    color: white;            /* Cor do texto. */
+    border: 0;               /* Remove a borda padrão. */
+    border-radius: 6px;      /* Arredonda os cantos. */
+    padding: 12px;           /* Espaçamento interno. */
+    cursor: pointer;         /* Transforma o cursor em uma mão. */
+    font-size: 1rem;         /* Define o tamanho do texto. */
+}
+
+/*
+    A pseudoclasse :hover aplica um estilo quando
+    o usuário posiciona o mouse sobre o elemento.
+*/
+
+button:hover {
+    background: #3679e4;
+}
+
+/* Estilo específico para botões secundários. */
+.secundario {
+    background: #46546b;
+}
+
+
+/* ==================================================
+   9. ACESSIBILIDADE E NAVEGAÇÃO
+================================================== */
+
+/*
+    A pseudoclasse :focus-visible destaca os elementos
+    que recebem foco visível, especialmente durante
+    a navegação utilizando a tecla TAB.
+
+    Essa propriedade contribui para a acessibilidade do site.
+*/
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #ffcf70;  /* Adiciona um contorno amarelo. */
+}
+
+
+/* ==================================================
+   10. CARRINHO DE COMPRAS
+================================================== */
+
+.carrinho {
+    /* Cria um espaço entre o catálogo e o carrinho. */
+    margin-top: 24px;
+}
+
+
+/* ==================================================
+   11. FORMULÁRIOS
+================================================== */
+
+/* Estilização dos rótulos dos campos. */
+label {
+    display: block;          /* Faz o rótulo ocupar uma linha própria. */
+    margin-top: 16px;        /* Espaçamento superior. */
+    margin-bottom: 6px;      /* Espaçamento inferior. */
+}
+
+/*
+    input  → Campo de entrada de dados.
+    select → Campo de seleção de opções.
+*/
+
+input,
+select {
+    width: 100%;                  /* Ocupa toda a largura disponível. */
+    padding: 10px;                /* Espaçamento interno. */
+    border-radius: 6px;           /* Arredonda os cantos. */
+    border: 1px solid #aaa;       /* Adiciona uma borda cinza. */
+    font-size: 1rem;              /* Define o tamanho do texto. */
+}
+
+
+/* ==================================================
+   12. RODAPÉ (FOOTER)
+================================================== */
+
+footer {
+    text-align: center;      /* Centraliza o texto. */
+    padding: 20px;           /* Adiciona espaçamento interno. */
+    color: #b9c7df;          /* Define a cor do texto. */
+}
+
+
+/* ==================================================
+   13. RESPONSIVIDADE - MEDIA QUERIES
+================================================== */
+
+/*
+    As Media Queries permitem adaptar o layout de acordo
+    com o tamanho da tela do dispositivo.
+
+    Computadores: 3 colunas.
+    Tablets:      2 colunas.
+    Celulares:    1 coluna.
+*/
+
+
+/* Telas com largura de até 700 pixels. */
+@media (max-width: 700px) {
+
+    .catalogo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* Telas com largura de até 400 pixels. */
+@media (max-width: 400px) {
+
+    .catalogo {
+        grid-template-columns: 1fr;
+    }
+
+}

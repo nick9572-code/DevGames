@@ -1,0 +1,242 @@
+<!DOCTYPE html> <!--Tipo do Documento-->
+<html lang="pt-BR"> <!-- Idioma -->
+
+<head>
+    <meta charset="UTF-8"> <!-- Caracteres especiais - formato -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--titulo na aba-->
+    <title>Games</title>
+
+    <!--NÃO ESQUEÇA DE CHAMAR O STYLE AQUI!!! -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- CABEÇARIO: apresenta indentidade do site-->
+    <header>
+        <h1>LOJA DE GAMES DOS DEVS DA 262N</h1>
+        <h2>Senac São Leopoldo | Tecnologia</h2>
+    </header>
+
+    <main>
+
+        <h2>Jogos no precinho pra voce!!</h2>
+
+        <!-- CATALOGO: agrupar os produtos da loja-->
+        <section class="catalogo">
+
+            <!-- Cada article representa um produto 
+            class: permite aplicar o estilo do css (referencia)
+            src: indica o caminho da imagem (fonte)
+            alt: descreve a imagem
+            onclick: executa uma função js ao clicar
+            id: indentifica um elemento unico do HTML
+            -->
+
+            <!--produto 1: indice 0-->
+
+            <article class="produto">
+
+                <img src="imagens/j1.png" alt="assassins">
+
+                <h3>Assassin`s creed</h3>
+
+                <p class="preco">R$199,90</p>
+
+                <!--controles para alterar a quantidade do produto-->
+                <div class="quantidade">
+
+                    <!--Remove uma unidade do jogo-->
+                    <button onclick="removerJogo(0)">-</button>
+
+                    <!--Quantidade atualizada pelo JS-->
+                    <span id="qtd0">0</span>
+
+                    <!--Adiciona uma quantidade do jogo-->
+                    <button onclick="adicionarJogo(0)">+</button>
+
+                </div>
+
+                <!--TERMINOU PRODUTO 01-->
+
+            </article>
+
+
+            <!--produto 2: indice 1-->
+
+            <article class="produto">
+
+                <img src="imagens/j2.jpeg" alt="skyrim">
+
+                <h3>Skyrim</h3>
+
+                <p class="preco">R$79,99</p>
+
+                <!--controles para alterar a quantidade do produto-->
+                <div class="quantidade">
+
+                    <!--Remove uma unidade do jogo-->
+                    <button onclick="removerJogo(1)">-</button>
+
+                    <!--Quantidade atualizada pelo JS-->
+                    <span id="qtd1">0</span>
+
+                    <!--Adiciona uma quantidade do jogo-->
+                    <button onclick="adicionarJogo(1)">+</button>
+
+                </div>
+
+                <!--TERMINOU PRODUTO 02-->
+
+            </article>
+
+
+            <!--produto 3: indice 2-->
+
+            <article class="produto">
+
+                <img src="imagens/j3.jpg" alt="metal">
+
+                <h3>Metal Gear Solid</h3>
+
+                <p class="preco">R$99,90</p>
+
+                <!--controles para alterar a quantidade do produto-->
+                <div class="quantidade">
+
+                    <!--Remove uma unidade do jogo-->
+                    <button onclick="removerJogo(2)">-</button>
+
+                    <!--Quantidade atualizada pelo JS-->
+                    <span id="qtd2">0</span>
+
+                    <!--Adiciona uma quantidade do jogo-->
+                    <button onclick="adicionarJogo(2)">+</button>
+
+                </div>
+
+                <!--TERMINOU PRODUTO 03-->
+
+            </article>
+
+
+            <!--produto 4: indice 3-->
+
+            <article class="produto">
+
+                <img src="imagens/j4.jpeg" alt="elden">
+
+                <h3>Elden Ring</h3>
+
+                <p class="preco">R$299,90</p>
+
+                <!--controles para alterar a quantidade do produto-->
+                <div class="quantidade">
+
+                    <!--Remove uma unidade do jogo-->
+                    <button onclick="removerJogo(3)">-</button>
+
+                    <!--Quantidade atualizada pelo JS-->
+                    <span id="qtd3">0</span>
+
+                    <!--Adiciona uma quantidade do jogo-->
+                    <button onclick="adicionarJogo(3)">+</button>
+
+                </div>
+
+                <!--TERMINOU PRODUTO 04-->
+
+            </article>
+
+
+            <!--produto 5: indice 4-->
+
+            <article class="produto">
+
+                <img src="imagens/j5.jpg" alt="shadow">
+
+                <h3>Shadow of the Colossus</h3>
+
+                <p class="preco">R$120,90</p>
+
+                <!--controles para alterar a quantidade do produto-->
+                <div class="quantidade">
+
+                    <!--Remove uma unidade do jogo-->
+                    <button onclick="removerJogo(4)">-</button>
+
+                    <!--Quantidade atualizada pelo JS-->
+                    <span id="qtd4">0</span>
+
+                    <!--Adiciona uma quantidade do jogo-->
+                    <button onclick="adicionarJogo(4)">+</button>
+
+                </div>
+
+                <!--TERMINOU PRODUTO 05-->
+
+            </article>
+
+        </section>
+
+
+        <!--CARRINHO DE COMPRAS-->
+
+        <section class="carrinho">
+
+            <h1>Carrinho de compras</h1>
+
+            <!--Lista preenchida pelo JS com os jogos selecionados-->
+            <ul id="lista"></ul>
+
+            <!--Campo para digitar o cupom de desconto-->
+            <label for="cupom">Cupom promocional (DEV10)</label>
+
+            <!--onimput executa a função sempre que o usuario digitar-->
+            <input id="cupom" type="text" oninput="atualizarTela()" placeholder="digite cupom">
+
+            <!--Exibe a mensagem de validação do cupom-->
+            <p id="avisoCupom"></p>
+
+            <!--Seleção de forma de pagamneto-->
+            <label for="pagamento">Forma de pagamento</label>
+
+            <!--ONCHANGE EXECUTA A FUNÇÃO QUANDO A OPÇÃO É AÇTERADA-->
+            <select id="pagamento" onchange="atualizarTela()">
+
+                <option value="pix">pix (5% de desconto)</option>
+                <option value="credito">Cartão de Credito</option>
+                <option value="debito">Cartão de Debito</option>
+
+            </select>
+
+            <!--Valores calculados a atualizados pelo JS-->
+
+            <p>Subtotal: <strong id="subtotal"></strong></p>
+
+            <p>Desconto: <strong id="desconto"></strong></p>
+
+            <p class="total">Total: <strong id="total"></strong></p>
+
+            <!--Executa a função para finalizar a compra-->
+            <button onclick="finalizarCompra()">Finalizar Compra</button>
+
+            <!--Executar a função responsavel por zerar o carrinho-->
+            <button class="secundario" onclick="limparCarrinho()">Limpar Carrinho</button>
+
+            <!--Mensagem apresentada pelo JavaScript-->
+            <p id="mensagem"></p>
+
+        </section>
+
+    </main>
+
+    <!--Chama o arquivo JavaScript-->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

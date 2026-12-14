@@ -3,11 +3,11 @@
 
 ## Sobre o projeto 
 
-#🎮 Loja de Jogos
+# 🎮 Loja de Jogos
 
 Projeto de desenvolvimento de um site de loja de jogos digitais, criado com o objetivo de apresentar produtos de forma organizada e oferecer uma experiência simples e intuitiva aos usuários.
 
-##🛠️ Tecnologias utilizadas
+## 🛠️ Tecnologias utilizadas
 
 HTML5
 
@@ -15,7 +15,7 @@ CSS3
 
 JavaScript
 
-##📌 Funcionalidades
+## 📌 Funcionalidades
 
 Exibição de jogos disponíveis.
 

@@ -28,3 +28,14 @@ Interação com os produtos através do JavaScript.
 ## 🚀 Objetivo
 
 Desenvolver uma plataforma de venda de jogos digitais, aplicando conhecimentos de desenvolvimento web e programação.
+
+## 📂 Estrutura do Projeto
+<img width="271" height="187" alt="image" src="https://github.com/user-attachments/assets/8f44aaff-07fc-4fd3-bc23-735c17b57cd9" />
+
+
+<p align ="center"> 
+<strong> DevGame | Desenvolvido por: Eduardo Quevedo| Sao Leopoldo 14/12/2026
+</strong>
+
+</p>
+

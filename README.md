@@ -25,6 +25,6 @@ Interface intuitiva e responsiva.
 
 Interação com os produtos através do JavaScript.
 
-🚀 Objetivo
+## 🚀 Objetivo
 
 Desenvolver uma plataforma de venda de jogos digitais, aplicando conhecimentos de desenvolvimento web e programação.
